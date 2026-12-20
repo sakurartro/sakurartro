@@ -38,3 +38,5 @@
     </td>
   </tr>
 </table>
+
+[![Codeforces activity](./cf-heatmap.svg)](https://codeforces.com/profile/sakurartro)
