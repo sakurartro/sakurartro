@@ -50,7 +50,7 @@ for week in range(53):
 width = 53 * (size + gap) - gap
 height = 7 * (size + gap) - gap
 svg = (
-    f'<svg xmlns="http://w3.org" width="{width}" height="{height}" '
+    f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" '
     f'viewBox="0 0 {width} {height}">{"".join(rects)}</svg>'
 )
 
